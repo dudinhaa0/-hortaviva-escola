@@ -76,3 +76,7 @@ APK em `android\app\build\outputs\apk\debug\app-debug.apk`.
 - O bucket é público para a foto ser exibida por URL. As policies restringem upload e exclusão à pasta do próprio usuário.
 - O app inclui listagem e exclusão de registros. A exclusão tenta apagar também a imagem do Storage.
 - Se o professor exigir `android.yml`, o workflow já está em `.github/workflows/android.yml`.
+
+<img width="257" height="196" alt="Captura de tela 2026-12-04 091345" src="https://github.com/user-attachments/assets/534b6e38-d92d-4a29-9b78-b17abe79e28b" />
+<img width="1614" height="252" alt="Captura de tela 2026-12-04 091334" src="https://github.com/user-attachments/assets/7dd6d0fa-7e11-4619-9f77-8bb16dccea9e" />
+
