@@ -39,12 +39,6 @@ jobs:
           VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
           VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
 
-      - name: Adicionar plataforma Android
-        run: |
-          if [ ! -d android ]; then
-            npx cap add android
-          fi
-
       - name: Sincronizar Capacitor
         run: npx cap sync android
 
