@@ -1,0 +1,6 @@
+{
+  "appId": "br.com.hortaviva.escola",
+  "appName": "HortaViva Escola",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
